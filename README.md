@@ -1,8 +1,16 @@
-- 👋 Hi, I’m @f-ouimet
-
 <!---
 f-ouimet/f-ouimet is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
 
-Digital designs, FPGAs, embedded systems and robotics
+# Félix Ouimet
+
+## Interests
+
+Digital IC design, FPGAs, hardware accelerators, embedded systems, robotics and Edge AI
+
+## Projects I'm working on
+
+- A ternary LLM inference accelerator ASIC, prototyped on FPGA and designed with the LibreLane flow.
+
+
