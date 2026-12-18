@@ -11,6 +11,6 @@ Digital IC design, FPGAs, hardware accelerators, embedded systems, robotics and 
 
 ## Projects I'm working on
 
-- An LLM inference accelerator ASIC, prototyped on FPGA and designed with the LibreLane flow.
+- A machine learning inference accelerator ASIC, prototyped on FPGA and designed with the LibreLane flow.
 
 
