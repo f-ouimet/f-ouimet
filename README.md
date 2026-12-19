@@ -12,5 +12,6 @@ Digital IC design, FPGAs, hardware accelerators, embedded systems, robotics and 
 ## Projects I'm working on
 
 - A machine learning inference accelerator ASIC, prototyped on FPGA and designed with the LibreLane flow.
+  - Stretch goal: working RISCV SoC
 
 
